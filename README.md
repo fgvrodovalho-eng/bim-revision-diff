@@ -22,3 +22,7 @@ Requires Python 3.8+; no third-party packages. Redirect stdout to a JSON file to
 Use UTF-8 CSV with the same column names, units, scope and a stable unique key across both revisions. Pass `--key UniqueId` if that is the exported column name. Reordering rows or columns does not affect matching. Values are compared as trimmed strings, so normalize units and numeric formatting before exporting. Missing IDs, duplicate IDs and mismatched schemas stop the comparison.
 
 An element absent from a filtered export may simply be outside its scope. Review the reported changes against the model before classifying them as design decisions. All included data is fictional.
+
+## Coordination issue registers
+
+Use the [Clash Round Tracker](clash-round-tracker/) to compare issue IDs, owners and statuses across coordination meetings. The subproject includes two fictional registers and a worked example.
